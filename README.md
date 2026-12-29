@@ -1,8 +1,3 @@
-# Artificial-Noise-Network
-Modules for VCV rack, focusing on using artificial neural network as audio distortions and effect processors.
-
-These are vibe coded modules, built and tested on Mac M3, USE AT YOUR OWN RISK. I cannot take any responsability.
-
 # ANN 2.2.0 — Artificial Noise Network
 Private prototype for VCV Rack 2 on macOS · Philippe-Aubert Gauthier
 

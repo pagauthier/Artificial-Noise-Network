@@ -1,0 +1,63 @@
+{
+  "slug": "ArtificialNoiseNetwork",
+  "name": "Artificial Noise Network",
+  "version": "2.2.0",
+  "license": "proprietary",
+  "brand": "ANN",
+  "author": "Philippe-Aubert Gauthier",
+  "modules": [
+    {
+      "slug": "Spectral",
+      "name": "ANN SPECTRAL",
+      "description": "Eight-channel neural distortion; two hidden layers",
+      "tags": [
+        "Distortion",
+        "Effect"
+      ]
+    },
+    {
+      "slug": "Temporal",
+      "name": "ANN TEMPORAL",
+      "description": "Eight-channel neural distortion; two hidden layers",
+      "tags": [
+        "Distortion",
+        "Effect"
+      ]
+    },
+    {
+      "slug": "Feature",
+      "name": "ANN FEATURE",
+      "description": "Eight-channel neural distortion; two hidden layers",
+      "tags": [
+        "Distortion",
+        "Effect"
+      ]
+    },
+    {
+      "slug": "Recurrent",
+      "name": "ANN RECURRENT",
+      "description": "Eight-channel neural distortion; two hidden layers",
+      "tags": [
+        "Distortion",
+        "Effect"
+      ]
+    },
+    {
+      "slug": "Genome",
+      "name": "ANN GENOME",
+      "description": "Adjacent neural weight controller",
+      "tags": [
+        "Expander"
+      ]
+    },
+    {
+      "slug": "Reservoir",
+      "name": "ANN RESERVOIR",
+      "description": "24 delayed neurons with stereo and eight-channel reverb",
+      "tags": [
+        "Reverb",
+        "Delay"
+      ]
+    }
+  ]
+}
